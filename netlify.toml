@@ -1,0 +1,18 @@
+# Netlify configuration for ClientPulse Analytics Frontend (FRONTENED/)
+# Note: Netlify hosts the React/Vite frontend only.
+# The Python FastAPI + Scikit-learn backend (BACKENED/) and PostgreSQL database
+# must be hosted on a Python/container platform (e.g., Render, Railway, or Google Cloud Run)
+# and connected via the VITE_API_BASE_URL environment variable in Netlify Site Settings.
+
+[build]
+  base = "FRONTENED"
+  command = "npm ci && npm run build"
+  publish = "dist"
+
+[build.environment]
+  NODE_VERSION = "20"
+
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200

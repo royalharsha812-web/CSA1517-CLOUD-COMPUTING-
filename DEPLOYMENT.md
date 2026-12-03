@@ -24,7 +24,9 @@ A ready-to-use Blueprint is included in `render.yaml`.
 
 ---
 
-## Option 2: Vercel (Frontend) + Hosted PostgreSQL & FastAPI (Backend)
+## Option 2: Netlify or Vercel (Frontend) + Hosted PostgreSQL & FastAPI (Backend)
+
+> **Important Netlify Limitation:** Netlify serves static sites (`FRONTENED/`) and Node.js/Go/Edge serverless functions—it **cannot** natively run a long-lived Python FastAPI + Scikit-learn (`pandas`, `numpy`, `scikit-learn`) server or host a PostgreSQL server inside Netlify alone. To deploy with Netlify, host `FRONTENED/` on **Netlify** (configured via `netlify.toml`) and host `BACKENED/` + **PostgreSQL** on **Render**, **Railway**, or **Google Cloud Run**.
 
 ### Backend (`BACKENED/`)
 Deploy `BACKENED/` to Render, Railway, or Google Cloud Run with:
@@ -32,11 +34,18 @@ Deploy `BACKENED/` to Render, Railway, or Google Cloud Run with:
 - Start: `alembic upgrade head && uvicorn app.main:app --host 0.0.0.0 --port $PORT`
 - Env vars:
   - `APP_ENV=production`
-  - `DATABASE_URL=postgresql+psycopg://<user>:<password>@<host>:5432/<db>` (Note: if your provider gives `postgres://...`, replace prefix with `postgresql+psycopg://...`)
-  - `CORS_ORIGINS=https://<your-app>.vercel.app`
+  - `DATABASE_URL=postgresql+psycopg://<user>:<password>@<host>:5432/<db>` (`postgres://...` and `postgresql://...` are also auto-normalized)
+  - `CORS_ORIGINS=https://<your-site>.netlify.app` (or `https://<your-app>.vercel.app`)
   - `STORAGE_PROVIDER=local` (or `gcs` with `GCS_BUCKET_NAME` & `GCP_PROJECT_ID`)
 
-### Frontend (`FRONTENED/`)
+### Frontend (`FRONTENED/`) on Netlify
+1. In [Netlify](https://app.netlify.com/), click **Add new site → Import an existing project** and connect your GitHub repository.
+2. Netlify automatically detects `netlify.toml` (`base = "FRONTENED"`, `command = "npm ci && npm run build"`, `publish = "dist"`).
+3. Under **Site configuration → Environment variables**, add:
+   - `VITE_API_BASE_URL=https://<your-backend-domain>` (no trailing slash)
+4. Trigger **Deploy site** (and ensure `CORS_ORIGINS` on your backend matches `https://<your-site>.netlify.app`).
+
+### Frontend (`FRONTENED/`) on Vercel
 1. Import the repo in **Vercel** and set **Root Directory** to `FRONTENED`.
 2. `FRONTENED/vercel.json` is already configured for React Router SPA rewrites.
 3. Add environment variable:
