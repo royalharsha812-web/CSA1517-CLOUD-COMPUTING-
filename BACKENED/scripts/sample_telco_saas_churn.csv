@@ -1,0 +1,181 @@
+customerID,customer_name,email,Segment,Contract,tenure,MonthlyCharges,TotalCharges,PaymentMethod,TechSupport,support_tickets,Churn
+DEMO-1001,Lucas Patel,lucas.patel.1@example-demo.local,Fiber Cloud,Month-to-month,29,71.79,2090.53,Electronic check,Yes,0,Yes
+DEMO-1002,Aarav Rivera,aarav.rivera.2@example-demo.local,Fiber Cloud,One year,70,84.62,5938.75,Electronic check,No,0,Yes
+DEMO-1003,Elena Patel,elena.patel.3@example-demo.local,Fiber Cloud,Month-to-month,45,97.86,4427.62,Bank transfer (automatic),No,3,Yes
+DEMO-1004,Elena Nair,elena.nair.4@example-demo.local,Fiber Cloud,Month-to-month,30,104.45,3133.71,Bank transfer (automatic),No,0,Yes
+DEMO-1005,Lucas Brooks,lucas.brooks.5@example-demo.local,Standard Plan,One year,10,65.33,653.48,Mailed check,Yes,2,No
+DEMO-1006,Aarav Nguyen,aarav.nguyen.6@example-demo.local,Standard Plan,Two year,37,72.17,2667.88,Credit card (automatic),No,3,No
+DEMO-1007,Liam Brooks,liam.brooks.7@example-demo.local,Fiber Cloud,One year,69,89.63,6178.24,Mailed check,No,0,Yes
+DEMO-1008,Priya Carter,priya.carter.8@example-demo.local,Standard Plan,Two year,39,61.07,2376.79,Bank transfer (automatic),Yes,2,No
+DEMO-1009,Ethan Brooks,ethan.brooks.9@example-demo.local,Standard Plan,Month-to-month,38,72.52,2751.3,Bank transfer (automatic),Yes,1,Yes
+DEMO-1010,Lucas Brooks,lucas.brooks.10@example-demo.local,Starter Tier,Month-to-month,26,39.47,1032.43,Electronic check,No,1,Yes
+DEMO-1011,Elena Brooks,elena.brooks.11@example-demo.local,Fiber Cloud,Month-to-month,11,85.98,961.41,Electronic check,No,4,Yes
+DEMO-1012,Ethan Nair,ethan.nair.12@example-demo.local,Enterprise Suite,Month-to-month,70,115.21,8076.57,Bank transfer (automatic),No,0,Yes
+DEMO-1013,Elena Sharma,elena.sharma.13@example-demo.local,Standard Plan,Month-to-month,29,43.88,1258.78,Electronic check,Yes,0,No
+DEMO-1014,Ethan Carter,ethan.carter.14@example-demo.local,Standard Plan,Two year,48,67.84,3245.2,Bank transfer (automatic),No,1,No
+DEMO-1015,Aarav Bennett,aarav.bennett.15@example-demo.local,Standard Plan,One year,8,69.57,549.17,Bank transfer (automatic),No,0,No
+DEMO-1016,Priya Foster,priya.foster.16@example-demo.local,Standard Plan,Two year,18,68.75,1259.55,Mailed check,Yes,1,No
+DEMO-1017,Rohan Sharma,rohan.sharma.17@example-demo.local,Fiber Cloud,Month-to-month,50,97.01,4873.79,Mailed check,No,0,Yes
+DEMO-1018,Aarav Nair,aarav.nair.18@example-demo.local,Standard Plan,Month-to-month,41,58.09,2372.99,Mailed check,Yes,3,Yes
+DEMO-1019,Priya Bennett,priya.bennett.19@example-demo.local,Starter Tier,Month-to-month,32,36.43,1173.37,Electronic check,No,0,No
+DEMO-1020,Maya Brooks,maya.brooks.20@example-demo.local,Enterprise Suite,One year,39,103.29,4038.16,Bank transfer (automatic),Yes,0,No
+DEMO-1021,Noah Carter,noah.carter.21@example-demo.local,Starter Tier,Two year,68,33.58,2280.54,Mailed check,Yes,2,No
+DEMO-1022,Lucas Patel,lucas.patel.22@example-demo.local,Starter Tier,Month-to-month,15,27.04,399.03,Bank transfer (automatic),No,1,Yes
+DEMO-1023,Aarav Patel,aarav.patel.23@example-demo.local,Standard Plan,Two year,14,62.39,888.11,Bank transfer (automatic),No,1,No
+DEMO-1024,Aria Carter,aria.carter.24@example-demo.local,Standard Plan,Two year,49,43.34,2145.98,Mailed check,Yes,3,No
+DEMO-1025,Maya Bennett,maya.bennett.25@example-demo.local,Fiber Cloud,Two year,68,104.03,7068.51,Electronic check,Yes,3,Yes
+DEMO-1026,Aria Kim,aria.kim.26@example-demo.local,Standard Plan,Month-to-month,32,45.46,1474.06,Electronic check,No,0,No
+DEMO-1027,Maya Nguyen,maya.nguyen.27@example-demo.local,Fiber Cloud,Month-to-month,43,70.57,3039.89,Credit card (automatic),No,4,Yes
+DEMO-1028,Noah Carter,noah.carter.28@example-demo.local,Standard Plan,Two year,14,65.31,923.59,Bank transfer (automatic),No,3,No
+DEMO-1029,Aarav Das,aarav.das.29@example-demo.local,Enterprise Suite,Month-to-month,69,112.47,7762.68,Mailed check,No,2,No
+DEMO-1030,Priya Das,priya.das.30@example-demo.local,Starter Tier,Month-to-month,53,24.8,1326.0,Bank transfer (automatic),Yes,2,No
+DEMO-1031,Ethan Sharma,ethan.sharma.31@example-demo.local,Fiber Cloud,Month-to-month,42,84.36,3564.17,Credit card (automatic),Yes,2,Yes
+DEMO-1032,Lucas Bennett,lucas.bennett.32@example-demo.local,Standard Plan,Month-to-month,31,48.37,1494.26,Bank transfer (automatic),Yes,1,No
+DEMO-1033,Neha Nguyen,neha.nguyen.33@example-demo.local,Standard Plan,Month-to-month,52,42.18,2209.16,Electronic check,No,0,No
+DEMO-1034,Aria Rivera,aria.rivera.34@example-demo.local,Enterprise Suite,One year,16,103.26,1660.98,Mailed check,No,2,No
+DEMO-1035,Ethan Mehta,ethan.mehta.35@example-demo.local,Standard Plan,One year,21,50.29,1066.6,Credit card (automatic),No,2,Yes
+DEMO-1036,Priya Das,priya.das.36@example-demo.local,Fiber Cloud,Month-to-month,41,70.98,2901.29,Electronic check,No,1,No
+DEMO-1037,Rohan Sharma,rohan.sharma.37@example-demo.local,Fiber Cloud,Month-to-month,3,96.33,288.06,Credit card (automatic),No,1,Yes
+DEMO-1038,Neha Nguyen,neha.nguyen.38@example-demo.local,Enterprise Suite,Month-to-month,63,86.16,5419.68,Bank transfer (automatic),Yes,5,Yes
+DEMO-1039,Rohan Nair,rohan.nair.39@example-demo.local,Standard Plan,Month-to-month,55,43.61,2392.02,Electronic check,No,0,No
+DEMO-1040,Rohan Brooks,rohan.brooks.40@example-demo.local,Standard Plan,Month-to-month,70,49.18,3465.89,Electronic check,Yes,4,Yes
+DEMO-1041,Aarav Nair,aarav.nair.41@example-demo.local,Fiber Cloud,Month-to-month,15,76.06,1132.61,Credit card (automatic),Yes,2,Yes
+DEMO-1042,Noah Patel,noah.patel.42@example-demo.local,Standard Plan,Two year,48,54.69,2613.16,Credit card (automatic),Yes,0,No
+DEMO-1043,Lucas Nair,lucas.nair.43@example-demo.local,Standard Plan,Two year,48,55.71,2679.32,Bank transfer (automatic),No,3,No
+DEMO-1044,Elena Bennett,elena.bennett.44@example-demo.local,Starter Tier,Month-to-month,20,26.75,552.33,Bank transfer (automatic),No,1,No
+DEMO-1045,Neha Brooks,neha.brooks.45@example-demo.local,Enterprise Suite,Month-to-month,12,96.16,1165.65,Electronic check,No,3,Yes
+DEMO-1046,Maya Kim,maya.kim.46@example-demo.local,Standard Plan,Month-to-month,36,48.11,1733.22,Bank transfer (automatic),Yes,2,No
+DEMO-1047,Sophia Foster,sophia.foster.47@example-demo.local,Standard Plan,Month-to-month,29,63.25,1841.39,Bank transfer (automatic),No,1,Yes
+DEMO-1048,Noah Brooks,noah.brooks.48@example-demo.local,Fiber Cloud,One year,41,87.83,3594.69,Bank transfer (automatic),No,5,No
+DEMO-1049,Noah Nguyen,noah.nguyen.49@example-demo.local,Enterprise Suite,Month-to-month,69,90.06,6236.9,Credit card (automatic),No,0,Yes
+DEMO-1050,Noah Foster,noah.foster.50@example-demo.local,Enterprise Suite,Month-to-month,7,95.1,670.37,Bank transfer (automatic),Yes,0,No
+DEMO-1051,Noah Patel,noah.patel.51@example-demo.local,Starter Tier,Month-to-month,54,33.06,1788.26,Bank transfer (automatic),No,0,No
+DEMO-1052,Neha Das,neha.das.52@example-demo.local,Fiber Cloud,One year,28,71.0,1979.26,Bank transfer (automatic),No,0,No
+DEMO-1053,Aria Brooks,aria.brooks.53@example-demo.local,Standard Plan,Month-to-month,30,62.0,1882.35,Bank transfer (automatic),Yes,2,No
+DEMO-1054,Liam Patel,liam.patel.54@example-demo.local,Fiber Cloud,Two year,50,89.06,4465.55,Credit card (automatic),No,1,No
+DEMO-1055,Priya Nair,priya.nair.55@example-demo.local,Fiber Cloud,Month-to-month,42,68.96,2915.74,Credit card (automatic),Yes,5,No
+DEMO-1056,Noah Nair,noah.nair.56@example-demo.local,Fiber Cloud,One year,61,84.36,5148.4,Credit card (automatic),Yes,1,No
+DEMO-1057,Elena Bennett,elena.bennett.57@example-demo.local,Fiber Cloud,Month-to-month,53,78.66,4175.98,Bank transfer (automatic),No,0,Yes
+DEMO-1058,Rohan Rivera,rohan.rivera.58@example-demo.local,Standard Plan,Month-to-month,70,58.59,4106.24,Bank transfer (automatic),Yes,0,No
+DEMO-1059,Noah Foster,noah.foster.59@example-demo.local,Starter Tier,Month-to-month,4,23.96,102.87,Bank transfer (automatic),Yes,0,No
+DEMO-1060,Priya Foster,priya.foster.60@example-demo.local,Starter Tier,One year,20,26.84,555.19,Mailed check,Yes,1,No
+DEMO-1061,Maya Nair,maya.nair.61@example-demo.local,Enterprise Suite,Two year,67,87.79,5898.44,Electronic check,Yes,0,No
+DEMO-1062,Neha Nair,neha.nair.62@example-demo.local,Starter Tier,Month-to-month,20,39.07,781.49,Mailed check,Yes,5,Yes
+DEMO-1063,Rohan Nguyen,rohan.nguyen.63@example-demo.local,Starter Tier,Month-to-month,41,29.65,1227.2,Credit card (automatic),Yes,1,Yes
+DEMO-1064,Ethan Nair,ethan.nair.64@example-demo.local,Enterprise Suite,Month-to-month,57,88.99,5092.27,Mailed check,Yes,1,No
+DEMO-1065,Elena Nair,elena.nair.65@example-demo.local,Standard Plan,One year,43,54.16,2342.63,Credit card (automatic),Yes,2,No
+DEMO-1066,Lucas Brooks,lucas.brooks.66@example-demo.local,Starter Tier,One year,56,22.51,1252.21,Electronic check,Yes,0,No
+DEMO-1067,Noah Kim,noah.kim.67@example-demo.local,Enterprise Suite,Month-to-month,68,101.48,6910.02,Bank transfer (automatic),Yes,1,No
+DEMO-1068,Maya Foster,maya.foster.68@example-demo.local,Standard Plan,Month-to-month,2,51.2,90.35,Mailed check,No,2,Yes
+DEMO-1069,Noah Foster,noah.foster.69@example-demo.local,Starter Tier,Month-to-month,50,28.97,1445.33,Credit card (automatic),Yes,5,No
+DEMO-1070,Noah Sharma,noah.sharma.70@example-demo.local,Standard Plan,One year,7,68.65,496.58,Electronic check,No,0,Yes
+DEMO-1071,Noah Bennett,noah.bennett.71@example-demo.local,Standard Plan,One year,18,62.68,1130.87,Bank transfer (automatic),Yes,0,No
+DEMO-1072,Aria Mehta,aria.mehta.72@example-demo.local,Fiber Cloud,Month-to-month,70,81.54,5699.38,Mailed check,No,5,Yes
+DEMO-1073,Elena Patel,elena.patel.73@example-demo.local,Enterprise Suite,Month-to-month,29,119.41,3480.07,Bank transfer (automatic),No,0,Yes
+DEMO-1074,Sophia Kim,sophia.kim.74@example-demo.local,Standard Plan,One year,49,45.47,2214.03,Mailed check,No,4,Yes
+DEMO-1075,Priya Bennett,priya.bennett.75@example-demo.local,Standard Plan,Two year,31,43.45,1371.79,Electronic check,Yes,3,Yes
+DEMO-1076,Sophia Kim,sophia.kim.76@example-demo.local,Standard Plan,One year,70,46.94,3274.76,Bank transfer (automatic),No,4,No
+DEMO-1077,Aria Kim,aria.kim.77@example-demo.local,Fiber Cloud,Month-to-month,31,71.68,2246.19,Bank transfer (automatic),No,0,No
+DEMO-1078,Sophia Patel,sophia.patel.78@example-demo.local,Standard Plan,One year,3,73.64,214.13,Credit card (automatic),Yes,1,No
+DEMO-1079,Maya Kim,maya.kim.79@example-demo.local,Standard Plan,Two year,50,46.63,2326.53,Electronic check,Yes,0,No
+DEMO-1080,Maya Nair,maya.nair.80@example-demo.local,Enterprise Suite,Month-to-month,7,90.07,633.42,Bank transfer (automatic),Yes,1,Yes
+DEMO-1081,Neha Sharma,neha.sharma.81@example-demo.local,Standard Plan,Two year,54,72.85,3938.06,Bank transfer (automatic),Yes,1,No
+DEMO-1082,Priya Patel,priya.patel.82@example-demo.local,Enterprise Suite,Month-to-month,17,96.0,1656.79,Bank transfer (automatic),No,1,Yes
+DEMO-1083,Aria Patel,aria.patel.83@example-demo.local,Starter Tier,One year,71,25.71,1823.97,Bank transfer (automatic),No,2,No
+DEMO-1084,Elena Bennett,elena.bennett.84@example-demo.local,Fiber Cloud,Two year,55,70.48,3865.26,Credit card (automatic),Yes,1,No
+DEMO-1085,Ethan Rivera,ethan.rivera.85@example-demo.local,Enterprise Suite,Month-to-month,46,119.94,5504.3,Electronic check,No,1,Yes
+DEMO-1086,Maya Carter,maya.carter.86@example-demo.local,Standard Plan,Month-to-month,14,45.68,633.57,Bank transfer (automatic),Yes,1,No
+DEMO-1087,Aria Brooks,aria.brooks.87@example-demo.local,Fiber Cloud,Month-to-month,40,80.99,3250.89,Electronic check,Yes,0,No
+DEMO-1088,Rohan Mehta,rohan.mehta.88@example-demo.local,Enterprise Suite,Month-to-month,40,113.86,4541.5,Electronic check,Yes,2,Yes
+DEMO-1089,Lucas Mehta,lucas.mehta.89@example-demo.local,Enterprise Suite,Month-to-month,35,93.62,3288.83,Credit card (automatic),No,0,Yes
+DEMO-1090,Neha Sharma,neha.sharma.90@example-demo.local,Fiber Cloud,Month-to-month,28,96.27,2700.46,Bank transfer (automatic),Yes,1,No
+DEMO-1091,Ethan Rivera,ethan.rivera.91@example-demo.local,Standard Plan,Two year,16,55.96,883.47,Electronic check,No,1,No
+DEMO-1092,Rohan Brooks,rohan.brooks.92@example-demo.local,Fiber Cloud,Month-to-month,42,103.06,4327.99,Bank transfer (automatic),Yes,0,No
+DEMO-1093,Ethan Patel,ethan.patel.93@example-demo.local,Enterprise Suite,Month-to-month,44,93.86,4136.06,Electronic check,No,1,No
+DEMO-1094,Lucas Carter,lucas.carter.94@example-demo.local,Fiber Cloud,Month-to-month,26,73.66,1938.21,Credit card (automatic),No,2,No
+DEMO-1095,Sophia Bennett,sophia.bennett.95@example-demo.local,Starter Tier,One year,42,21.71,914.51,Electronic check,No,1,No
+DEMO-1096,Priya Brooks,priya.brooks.96@example-demo.local,Enterprise Suite,Month-to-month,48,118.27,5686.56,Bank transfer (automatic),No,1,No
+DEMO-1097,Aria Sharma,aria.sharma.97@example-demo.local,Enterprise Suite,Two year,53,92.53,4907.11,Credit card (automatic),No,5,Yes
+DEMO-1098,Lucas Carter,lucas.carter.98@example-demo.local,Fiber Cloud,One year,57,90.56,5162.42,Credit card (automatic),Yes,2,No
+DEMO-1099,Priya Kim,priya.kim.99@example-demo.local,Fiber Cloud,One year,37,99.51,3672.88,Electronic check,Yes,4,Yes
+DEMO-1100,Lucas Das,lucas.das.100@example-demo.local,Standard Plan,Month-to-month,11,67.33,752.43,Credit card (automatic),Yes,2,Yes
+DEMO-1101,Elena Sharma,elena.sharma.101@example-demo.local,Enterprise Suite,Month-to-month,28,98.67,2753.96,Electronic check,Yes,1,Yes
+DEMO-1102,Aria Rivera,aria.rivera.102@example-demo.local,Fiber Cloud,Month-to-month,17,73.71,1263.06,Mailed check,No,0,Yes
+DEMO-1103,Aria Nguyen,aria.nguyen.103@example-demo.local,Starter Tier,One year,58,39.61,2318.54,Electronic check,No,1,No
+DEMO-1104,Rohan Rivera,rohan.rivera.104@example-demo.local,Enterprise Suite,Two year,64,92.99,5955.58,Bank transfer (automatic),Yes,2,No
+DEMO-1105,Priya Brooks,priya.brooks.105@example-demo.local,Fiber Cloud,Month-to-month,58,73.45,4253.98,Bank transfer (automatic),No,4,Yes
+DEMO-1106,Rohan Rivera,rohan.rivera.106@example-demo.local,Enterprise Suite,Month-to-month,11,100.0,1111.0,Credit card (automatic),Yes,0,No
+DEMO-1107,Sophia Das,sophia.das.107@example-demo.local,Standard Plan,One year,61,44.54,2735.34,Bank transfer (automatic),No,0,No
+DEMO-1108,Noah Patel,noah.patel.108@example-demo.local,Fiber Cloud,Month-to-month,59,98.96,5848.92,Bank transfer (automatic),Yes,0,Yes
+DEMO-1109,Elena Nguyen,elena.nguyen.109@example-demo.local,Standard Plan,Month-to-month,11,72.51,814.07,Bank transfer (automatic),Yes,1,Yes
+DEMO-1110,Lucas Mehta,lucas.mehta.110@example-demo.local,Starter Tier,Month-to-month,3,36.43,98.44,Credit card (automatic),No,0,Yes
+DEMO-1111,Elena Bennett,elena.bennett.111@example-demo.local,Fiber Cloud,One year,60,85.71,5156.24,Mailed check,Yes,0,Yes
+DEMO-1112,Maya Sharma,maya.sharma.112@example-demo.local,Fiber Cloud,Month-to-month,51,88.09,4485.23,Bank transfer (automatic),Yes,3,Yes
+DEMO-1113,Priya Kim,priya.kim.113@example-demo.local,Enterprise Suite,Month-to-month,57,120.79,6889.93,Mailed check,No,3,Yes
+DEMO-1114,Priya Mehta,priya.mehta.114@example-demo.local,Standard Plan,Two year,46,52.49,2417.38,Credit card (automatic),Yes,2,No
+DEMO-1115,Aarav Das,aarav.das.115@example-demo.local,Starter Tier,Month-to-month,56,21.88,1235.78,Bank transfer (automatic),Yes,4,Yes
+DEMO-1116,Neha Bennett,neha.bennett.116@example-demo.local,Standard Plan,Month-to-month,9,53.59,468.61,Electronic check,No,4,Yes
+DEMO-1117,Priya Nair,priya.nair.117@example-demo.local,Fiber Cloud,Month-to-month,41,77.24,3171.8,Bank transfer (automatic),Yes,0,Yes
+DEMO-1118,Sophia Nguyen,sophia.nguyen.118@example-demo.local,Starter Tier,Month-to-month,63,24.32,1545.69,Mailed check,No,2,No
+DEMO-1119,Ethan Rivera,ethan.rivera.119@example-demo.local,Fiber Cloud,Month-to-month,21,102.31,2153.86,Electronic check,Yes,3,Yes
+DEMO-1120,Sophia Sharma,sophia.sharma.120@example-demo.local,Enterprise Suite,One year,60,117.15,7026.37,Mailed check,No,1,No
+DEMO-1121,Neha Patel,neha.patel.121@example-demo.local,Fiber Cloud,Month-to-month,10,93.16,947.81,Credit card (automatic),Yes,2,Yes
+DEMO-1122,Ethan Sharma,ethan.sharma.122@example-demo.local,Standard Plan,Month-to-month,39,64.7,2545.94,Mailed check,Yes,0,No
+DEMO-1123,Ethan Brooks,ethan.brooks.123@example-demo.local,Fiber Cloud,Month-to-month,69,91.72,6320.53,Credit card (automatic),No,3,Yes
+DEMO-1124,Aarav Patel,aarav.patel.124@example-demo.local,Fiber Cloud,One year,34,96.38,3281.84,Credit card (automatic),No,2,Yes
+DEMO-1125,Maya Bennett,maya.bennett.125@example-demo.local,Enterprise Suite,Month-to-month,8,91.32,721.31,Mailed check,No,2,Yes
+DEMO-1126,Rohan Carter,rohan.carter.126@example-demo.local,Standard Plan,Month-to-month,14,50.56,696.71,Electronic check,No,3,Yes
+DEMO-1127,Liam Kim,liam.kim.127@example-demo.local,Starter Tier,One year,25,32.47,809.09,Electronic check,No,1,No
+DEMO-1128,Maya Nair,maya.nair.128@example-demo.local,Enterprise Suite,Month-to-month,64,108.9,6954.93,Electronic check,Yes,3,No
+DEMO-1129,Rohan Kim,rohan.kim.129@example-demo.local,Fiber Cloud,Month-to-month,72,88.47,6385.42,Electronic check,Yes,0,Yes
+DEMO-1130,Elena Kim,elena.kim.130@example-demo.local,Standard Plan,Month-to-month,19,58.0,1092.48,Electronic check,No,1,Yes
+DEMO-1131,Ethan Carter,ethan.carter.131@example-demo.local,Enterprise Suite,One year,21,100.72,2120.41,Bank transfer (automatic),No,2,Yes
+DEMO-1132,Aarav Kim,aarav.kim.132@example-demo.local,Enterprise Suite,Month-to-month,54,108.35,5836.97,Bank transfer (automatic),Yes,2,No
+DEMO-1133,Liam Rivera,liam.rivera.133@example-demo.local,Standard Plan,One year,49,43.01,2096.89,Electronic check,No,1,No
+DEMO-1134,Maya Mehta,maya.mehta.134@example-demo.local,Enterprise Suite,One year,61,119.91,7307.8,Electronic check,No,1,Yes
+DEMO-1135,Liam Foster,liam.foster.135@example-demo.local,Starter Tier,Month-to-month,46,40.09,1839.71,Bank transfer (automatic),Yes,0,No
+DEMO-1136,Noah Brooks,noah.brooks.136@example-demo.local,Standard Plan,One year,63,71.88,4524.38,Electronic check,No,3,No
+DEMO-1137,Elena Carter,elena.carter.137@example-demo.local,Fiber Cloud,Month-to-month,11,84.37,921.15,Bank transfer (automatic),No,0,No
+DEMO-1138,Neha Nguyen,neha.nguyen.138@example-demo.local,Fiber Cloud,One year,68,76.61,5213.38,Credit card (automatic),Yes,0,No
+DEMO-1139,Liam Mehta,liam.mehta.139@example-demo.local,Standard Plan,Two year,42,72.85,3070.54,Mailed check,Yes,2,No
+DEMO-1140,Aria Das,aria.das.140@example-demo.local,Starter Tier,Month-to-month,23,20.91,499.38,Credit card (automatic),Yes,4,No
+DEMO-1141,Noah Sharma,noah.sharma.141@example-demo.local,Fiber Cloud,One year,14,80.4,1131.57,Mailed check,Yes,3,No
+DEMO-1142,Maya Patel,maya.patel.142@example-demo.local,Enterprise Suite,One year,33,113.74,3765.4,Electronic check,No,3,Yes
+DEMO-1143,Priya Mehta,priya.mehta.143@example-demo.local,Standard Plan,Month-to-month,18,42.22,762.83,Electronic check,No,0,No
+DEMO-1144,Aarav Brooks,aarav.brooks.144@example-demo.local,Standard Plan,One year,8,47.11,398.8,Mailed check,No,2,No
+DEMO-1145,Noah Kim,noah.kim.145@example-demo.local,Standard Plan,Month-to-month,18,73.64,1338.6,Mailed check,Yes,2,No
+DEMO-1146,Neha Patel,neha.patel.146@example-demo.local,Enterprise Suite,One year,47,88.12,4146.86,Bank transfer (automatic),Yes,0,No
+DEMO-1147,Sophia Patel,sophia.patel.147@example-demo.local,Standard Plan,One year,63,67.88,4281.97,Bank transfer (automatic),Yes,1,No
+DEMO-1148,Noah Das,noah.das.148@example-demo.local,Fiber Cloud,Month-to-month,1,89.4,89.4,Mailed check,Yes,5,Yes
+DEMO-1149,Noah Mehta,noah.mehta.149@example-demo.local,Fiber Cloud,Month-to-month,54,100.98,5453.02,Electronic check,Yes,2,Yes
+DEMO-1150,Liam Rivera,liam.rivera.150@example-demo.local,Enterprise Suite,Month-to-month,29,118.39,3447.07,Bank transfer (automatic),No,3,Yes
+DEMO-1151,Elena Carter,elena.carter.151@example-demo.local,Fiber Cloud,Two year,58,69.19,4035.47,Mailed check,Yes,0,No
+DEMO-1152,Aarav Foster,aarav.foster.152@example-demo.local,Standard Plan,One year,7,56.05,407.53,Credit card (automatic),Yes,1,Yes
+DEMO-1153,Aria Nair,aria.nair.153@example-demo.local,Fiber Cloud,One year,42,100.42,4219.18,Electronic check,Yes,2,No
+DEMO-1154,Sophia Sharma,sophia.sharma.154@example-demo.local,Starter Tier,Two year,54,30.21,1628.34,Electronic check,No,0,No
+DEMO-1155,Aria Carter,aria.carter.155@example-demo.local,Standard Plan,Two year,47,58.96,2766.32,Electronic check,Yes,4,No
+DEMO-1156,Priya Rivera,priya.rivera.156@example-demo.local,Standard Plan,Month-to-month,35,43.27,1531.64,Credit card (automatic),Yes,1,No
+DEMO-1157,Elena Brooks,elena.brooks.157@example-demo.local,Starter Tier,Month-to-month,25,31.97,793.95,Credit card (automatic),Yes,1,Yes
+DEMO-1158,Elena Brooks,elena.brooks.158@example-demo.local,Enterprise Suite,One year,46,97.34,4494.75,Credit card (automatic),No,4,Yes
+DEMO-1159,Rohan Sharma,rohan.sharma.159@example-demo.local,Standard Plan,Month-to-month,19,60.69,1149.92,Electronic check,Yes,1,No
+DEMO-1160,Sophia Rivera,sophia.rivera.160@example-demo.local,Standard Plan,One year,33,65.15,2153.38,Credit card (automatic),No,0,No
+DEMO-1161,Sophia Carter,sophia.carter.161@example-demo.local,Starter Tier,One year,8,40.45,310.54,Electronic check,Yes,3,Yes
+DEMO-1162,Aria Carter,aria.carter.162@example-demo.local,Fiber Cloud,Month-to-month,48,91.6,4408.17,Electronic check,No,0,Yes
+DEMO-1163,Noah Rivera,noah.rivera.163@example-demo.local,Starter Tier,Month-to-month,56,22.41,1245.92,Electronic check,No,3,Yes
+DEMO-1164,Rohan Patel,rohan.patel.164@example-demo.local,Enterprise Suite,Month-to-month,32,124.61,3998.67,Mailed check,Yes,0,Yes
+DEMO-1165,Ethan Foster,ethan.foster.165@example-demo.local,Fiber Cloud,Month-to-month,22,99.28,2208.25,Mailed check,Yes,0,No
+DEMO-1166,Aria Nair,aria.nair.166@example-demo.local,Enterprise Suite,Month-to-month,10,112.38,1115.97,Mailed check,Yes,5,Yes
+DEMO-1167,Aria Mehta,aria.mehta.167@example-demo.local,Starter Tier,Month-to-month,31,33.51,1039.16,Credit card (automatic),Yes,1,No
+DEMO-1168,Aarav Patel,aarav.patel.168@example-demo.local,Enterprise Suite,Two year,33,109.21,3601.99,Credit card (automatic),No,1,No
+DEMO-1169,Rohan Mehta,rohan.mehta.169@example-demo.local,Fiber Cloud,One year,49,90.89,4441.89,Electronic check,Yes,2,No
+DEMO-1170,Priya Patel,priya.patel.170@example-demo.local,Fiber Cloud,Month-to-month,47,71.78,3380.94,Bank transfer (automatic),Yes,0,No
+DEMO-1171,Priya Nair,priya.nair.171@example-demo.local,Standard Plan,Month-to-month,50,66.93,3353.88,Mailed check,Yes,1,Yes
+DEMO-1172,Rohan Carter,rohan.carter.172@example-demo.local,Fiber Cloud,Month-to-month,64,74.19,4764.47,Bank transfer (automatic),Yes,2,No
+DEMO-1173,Neha Nguyen,neha.nguyen.173@example-demo.local,Enterprise Suite,Month-to-month,1,122.95,122.95,Electronic check,Yes,0,Yes
+DEMO-1174,Aria Nguyen,aria.nguyen.174@example-demo.local,Enterprise Suite,Month-to-month,51,123.75,6319.29,Electronic check,No,0,No
+DEMO-1175,Elena Patel,elena.patel.175@example-demo.local,Starter Tier,Month-to-month,70,38.18,2695.32,Electronic check,No,3,Yes
+DEMO-1176,Rohan Bennett,rohan.bennett.176@example-demo.local,Enterprise Suite,One year,31,95.11,2951.37,Credit card (automatic),No,1,No
+DEMO-1177,Aria Mehta,aria.mehta.177@example-demo.local,Standard Plan,Two year,35,61.0,2124.37,Electronic check,No,0,No
+DEMO-1178,Neha Bennett,neha.bennett.178@example-demo.local,Standard Plan,Month-to-month,43,42.34,1826.05,Bank transfer (automatic),Yes,1,No
+DEMO-1179,Lucas Nair,lucas.nair.179@example-demo.local,Standard Plan,Month-to-month,4,71.46,304.09,Credit card (automatic),No,0,Yes
+DEMO-1180,Maya Rivera,maya.rivera.180@example-demo.local,Enterprise Suite,Month-to-month,57,113.88,6504.59,Electronic check,No,2,Yes

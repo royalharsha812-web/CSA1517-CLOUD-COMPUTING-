@@ -1,0 +1,31 @@
+# Python / Backend
+BACKENED/.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+BACKENED/data/*.db
+BACKENED/data/*.db-*
+BACKENED/uploads/raw/*
+!BACKENED/uploads/raw/.gitkeep
+BACKENED/uploads/processed/*
+!BACKENED/uploads/processed/.gitkeep
+BACKENED/uploads/exports/*
+!BACKENED/uploads/exports/.gitkeep
+BACKENED/artifacts/models/*.joblib
+!BACKENED/artifacts/models/.gitkeep
+BACKENED/.env
+
+# Node / Frontend
+FRONTENED/node_modules/
+FRONTENED/dist/
+FRONTENED/.env
+FRONTENED/.env.local
+
+# Secrets & Cloud credentials (never commit)
+*.json.key
+*service-account*.json
+*firebase-adminsdk*.json
+.DS_Store
+Thumbs.db
+
