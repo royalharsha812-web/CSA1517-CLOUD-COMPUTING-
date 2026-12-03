@@ -57,6 +57,13 @@ class Settings(BaseSettings):
         if not db_url:
             raise ValueError("DATABASE_URL is required and cannot be empty.")
 
+        # Normalize PaaS postgres:// or plain postgresql:// URLs to psycopg3 driver
+        if db_url.startswith("postgres://"):
+            db_url = "postgresql+psycopg://" + db_url[len("postgres://") :]
+        elif db_url.startswith("postgresql://"):
+            db_url = "postgresql+psycopg://" + db_url[len("postgresql://") :]
+        self.DATABASE_URL = db_url
+
         is_postgres = db_url.startswith("postgresql")
         is_test_sqlite = self.APP_ENV == "test" and db_url.startswith("sqlite")
         if not is_postgres and not is_test_sqlite:

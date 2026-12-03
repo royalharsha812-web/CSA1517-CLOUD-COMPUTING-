@@ -3,7 +3,7 @@ import globals from "globals";
 import reactHooks from "eslint-plugin-react-hooks";
 
 export default [
-  { ignores: ["dist"] },
+  { ignores: ["dist", ".vite", "coverage"] },
   {
     files: ["**/*.{js,jsx}"],
     languageOptions: {
