@@ -38,12 +38,22 @@ Deploy `BACKENED/` to Render, Railway, or Google Cloud Run with:
   - `CORS_ORIGINS=https://<your-site>.netlify.app` (or `https://<your-app>.vercel.app`)
   - `STORAGE_PROVIDER=local` (or `gcs` with `GCS_BUCKET_NAME` & `GCP_PROJECT_ID`)
 
-### Frontend (`FRONTENED/`) on Netlify
+### Frontend (`FRONTENED/`) on Netlify (Git Auto-Deploy)
 1. In [Netlify](https://app.netlify.com/), click **Add new site → Import an existing project** and connect your GitHub repository.
-2. Netlify automatically detects `netlify.toml` (`base = "FRONTENED"`, `command = "npm ci && npm run build"`, `publish = "dist"`).
+2. Netlify automatically reads `netlify.toml` (`base = "FRONTENED"`, `command = "npm ci && npm run build"`, `publish = "dist"`).
 3. Under **Site configuration → Environment variables**, add:
    - `VITE_API_BASE_URL=https://<your-backend-domain>` (no trailing slash)
 4. Trigger **Deploy site** (and ensure `CORS_ORIGINS` on your backend matches `https://<your-site>.netlify.app`).
+
+### Frontend (`FRONTENED/dist`) on Netlify Drop (Manual Folder Drag-and-Drop)
+> **Important:** Never drag-and-drop the root `CLOUD CAP` folder or raw `FRONTENED` source folder onto Netlify Drop—Netlify Drop does not run `npm run build` or execute `BACKENED/` Python code.
+1. Deploy `BACKENED/` + PostgreSQL first (e.g., Render / Railway / Cloud Run) to get your live backend URL.
+2. Run:
+   ```powershell
+   .\FRONTENED\prepare_netlify_drop.ps1 -BackendUrl "https://<your-backend-domain>"
+   ```
+3. Drag and drop **only `FRONTENED/dist`** onto [Netlify Drop](https://app.netlify.com/drop). It already includes `index.html`, `assets/`, and `_redirects` for React Router.
+4. Set `CORS_ORIGINS=https://<your-netlify-site>.netlify.app` on your deployed backend.
 
 ### Frontend (`FRONTENED/`) on Vercel
 1. Import the repo in **Vercel** and set **Root Directory** to `FRONTENED`.
