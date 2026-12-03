@@ -20,6 +20,17 @@ from app.schemas.common import (
 router = APIRouter(tags=["Health & Settings"])
 
 
+@router.get("/")
+def root_info(settings: Settings = Depends(get_settings)):
+    return {
+        "service": f"{settings.APP_NAME} API",
+        "version": settings.APP_VERSION,
+        "status": "running",
+        "health": "/api/health",
+        "docs": "/docs",
+    }
+
+
 @router.get("/api/health", response_model=HealthResponse)
 def health_check(settings: Settings = Depends(get_settings)) -> HealthResponse:
     db_ok = check_db_connection(get_engine(settings))

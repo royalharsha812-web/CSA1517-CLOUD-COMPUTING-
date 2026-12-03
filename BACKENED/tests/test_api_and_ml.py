@@ -5,6 +5,10 @@ from app.services.demo_service import generate_demo_csv_bytes
 
 
 def test_health_and_empty_state(client):
+    root_res = client.get("/")
+    assert root_res.status_code == 200
+    assert root_res.json()["status"] == "running"
+
     res = client.get("/api/health")
     assert res.status_code == 200
     body = res.json()
