@@ -13,6 +13,9 @@ export function extractErrorMessage(err) {
     const detail = err.response.data.detail;
     return typeof detail === "string" ? detail : JSON.stringify(detail);
   }
+  if (err?.code === "ERR_NETWORK" || err?.message === "Network Error") {
+    return `Network Error reaching ${API_BASE_URL} — verify the backend is running/awake, VITE_API_BASE_URL is rebuilt, and CORS_ORIGINS on the backend includes ${window.location.origin}.`;
+  }
   if (err?.message) return err.message;
   return "An unexpected network error occurred.";
 }
