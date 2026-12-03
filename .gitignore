@@ -19,6 +19,7 @@ BACKENED/.env
 # Node / Frontend
 FRONTENED/node_modules/
 FRONTENED/dist/
+FRONTENED/.vite/
 FRONTENED/.env
 FRONTENED/.env.local
 
